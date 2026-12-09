@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "e2adf64720d5efbfd150ab257a2a814a26413935",
+    "author": "Andrea Gilardi <andrea.gilardi@unimib.it>",
+    "time": "2026-12-04T13:13:20Z",
+    "files": 1,
+    "merge": false,
+    "message": "Add note about covr\n\nskip ci\n"
+  },
+  "repo": "https://github.com/ropensci/osmextract",
+  "pkg": "osmextract",
+  "time": "2026-12-09T18:55:38Z"
+}
