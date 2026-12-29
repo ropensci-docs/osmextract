@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "64a3ead6b8f46d70c0cb32251c11aa2568c7fb86",
+    "author": "Andrea Gilardi <andrea.gilardi@unimib.it>",
+    "time": "2026-12-29T12:36:40Z",
+    "files": 2,
+    "merge": false,
+    "message": "add user-agent\n"
+  },
+  "repo": "https://github.com/ropensci/osmextract",
+  "pkg": "osmextract",
+  "time": "2026-12-29T13:25:04Z"
+}
